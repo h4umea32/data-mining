@@ -1,0 +1,2 @@
+"""Data mining demo package."""
+
